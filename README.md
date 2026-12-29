@@ -2,7 +2,7 @@
 
 An end-to-end, zero-cost **Retrieval-Augmented Generation (RAG)** data engineering pipeline built to parse complex railway cancellation rule tables, store vector embeddings with idempotent metadata tracking, and benchmark answer accuracy using automated **LLM-as-a-Judge** tests.
 
-🔗 **Live Interactive App:** [Launch Streamlit Demo](YOUR_STREAMLIT_APP_URL_HERE) *(Note: Allow ~30s cold start if the free cloud instance is waking up)*
+🔗 **Live Interactive App:** [Launch Streamlit Demo](https://irctc-rag-cancellationpolicy.streamlit.app/) *(Note: Allow ~30s cold start if the free cloud instance is waking up)*
 
 ---
 
