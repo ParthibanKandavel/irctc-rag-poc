@@ -1,0 +1,9 @@
+Question,Generated Answer,Top Similarity,Context Relevance (1-5),Faithfulness (1-5),Passed,Judge Notes
+What are the cancellation charges for a confirmed AC 2 Tier ticket cancelled more than 48 hours before departure?,Rs.200 plus GST,0.766,5,5,True,"The retrieved context contains the exact flat per-passenger cancellation charge for AC 2 Tier (>48 hours), and the answer accurately states Rs.200 plus GST."
+How much refund is given if a confirmed Tatkal ticket is cancelled?,"Based on the provided context:
+
+""No refund of fare shall be admissible on confirmed Tatkal Tickets.""",0.759,5,5,True,"The retrieved context explicitly states that no refund is admissible on confirmed Tatkal tickets, and the answer accurately reflects this without hallucination."
+What is the cancellation deadline for an RAC or Waitlisted ticket to get a refund?,"Based on the provided context, the cancellation deadline for an RAC or waitlisted ticket to get a refund is ""upto thirty minutes before the scheduled departure of the train irrespective of the distance."" 
+
+The context explicitly states: ""No refund of fare shall be granted on RAC or wait-listed ticket after thirty minutes before the scheduled departure of the train.""",0.785,5,5,True,"The retrieved context contains the correct information, and the answer is fully grounded while specifying the 30-minute prior rule."
+What is the maximum luggage weight allowed in Sleeper Class?,Not covered in the policy document.,0.658,1,5,True,"The retrieved context does not contain luggage weight limits, and the model correctly refused to answer as it is not covered in the policy."
